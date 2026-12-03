@@ -134,3 +134,4 @@ NEXUS Event Platform은 별도 앱 설치 없이 스마트폰 웹 브라우저�
 **PAICHAI NEXUS — 배재대학교 학생주도 융합 프로젝트 네트워크**
 
 https://github.com/paichai-nexus
+
